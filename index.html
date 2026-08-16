@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JARVIS — Centro de control</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-orb"></span><span>JARVIS</span></div>
+      <div class="system-status"><span class="status-dot"></span> SISTEMA EN LÍNEA</div>
+      <nav id="mainNav">
+        <button class="nav-item active" data-section="Inicio"><span>⌂</span> Inicio</button>
+        <button class="nav-item" data-section="Chat"><span>◉</span> Chat</button>
+        <button class="nav-item" data-section="Spotify"><span>♫</span> Spotify</button>
+        <button class="nav-item" data-section="Clima"><span>☼</span> Clima</button>
+        <button class="nav-item" data-section="Noticias"><span>▤</span> Noticias</button>
+        <button class="nav-item" data-section="Calendario"><span>□</span> Calendario</button>
+        <button class="nav-item" data-section="Gmail"><span>✉</span> Gmail</button>
+        <button class="nav-item" data-section="WhatsApp"><span>◌</span> WhatsApp</button>
+        <button class="nav-item" data-section="Instagram"><span>◎</span> Instagram</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-section="Memoria"><span>✦</span> Memoria</button>
+        <button class="nav-item" data-section="Configuración"><span>⚙</span> Configuración</button>
+        <div class="profile"><div class="avatar">EP</div><div><strong>Emilio Palma</strong><small>Usuario principal</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">CENTRO DE CONTROL</p><h1 id="sectionTitle">Buenos días, Emilio</h1></div>
+        <div class="top-actions"><div class="clock" id="clock">10:41:00</div><button class="icon-button" title="Notificaciones">♢<span class="notification-dot"></span></button><button class="icon-button" title="Configuración">⚙</button></div>
+      </header>
+
+      <section class="dashboard-grid" id="dashboard">
+        <div class="hero-card panel-glow">
+          <div class="hero-copy"><span class="pill"><i></i> JARVIS ACTIVO</span><h2>¿En qué te ayudo hoy?</h2><p>Puedo consultar información, organizar tu día y controlar tus servicios conectados.</p><div class="quick-actions"><button data-command="Pon música relajante">♫ Pon música</button><button data-command="¿Qué noticias hay hoy?">▤ Noticias</button><button data-command="Revisa mi calendario">□ Calendario</button></div></div>
+          <div class="core-wrap"><div class="core-ring ring-a"></div><div class="core-ring ring-b"></div><div class="core-ring ring-c"></div><div class="core-core">J<br><small>AI CORE</small></div><span class="orbit orbit-1"></span><span class="orbit orbit-2"></span></div>
+        </div>
+
+        <div class="widget weather"><div class="widget-head"><span>CLIMA EN TIEMPO REAL</span><b>⌁</b></div><div class="weather-main"><span class="weather-icon" id="weatherIcon">☼</span><div><strong id="temperature">28°</strong><small id="weatherText">Consultando Ciudad de México...</small></div></div><div class="weather-foot"><span id="maxTemp">Máx. --</span><span id="minTemp">Mín. --</span><span id="humidity">Humedad --</span></div></div>
+
+        <div class="widget dollar"><div class="widget-head"><span>DÓLAR / MXN</span><b>$</b></div><div class="rate-main"><span class="currency-symbol">$</span><div><strong id="dollarRate">--.--</strong><small id="rateText">Consultando tipo de cambio...</small></div></div><div class="rate-foot"><span id="rateUpdated">Última actualización: --</span><button class="refresh-rate" id="refreshRate">↻ Actualizar</button></div></div>
+
+        <div class="widget spotify"><div class="widget-head"><span>SPOTIFY</span><b>♫</b></div><div class="track"><div class="album">♪</div><div><strong>Tu música aquí</strong><small>Busca una canción o playlist</small></div></div><div class="player"><button>◀</button><button class="play" id="playButton">▶</button><button>▶</button></div><div class="progress"><i></i></div></div>
+
+        <div class="widget calendar"><div class="widget-head"><span>PRÓXIMO EVENTO</span><b>□</b></div><div class="event-date"><strong>16</strong><span>AGO<br><small>2026</small></span></div><div class="event-info"><strong>Organiza tu día</strong><small>Conecta tu calendario para ver eventos</small></div><button class="outline-button">ABRIR CALENDARIO</button></div>
+
+        <div class="widget news"><div class="widget-head"><span>NOTICIAS</span><b>▤</b></div><article><span class="news-tag">ACTUALIZADAS</span><strong id="newsHeadline">Tu resumen personalizado aparecerá aquí</strong><small id="newsText">Elige tus temas para recibir información actualizada.</small></article><article><span class="news-tag violet">JARVIS</span><strong>Centro de información en tiempo real</strong><small>Noticias, tecnología, deportes y más.</small></article><button class="outline-button news-button" id="newsButton">CONSULTAR NOTICIAS</button></div>
+
+        <div class="widget translator"><div class="widget-head"><span>TRADUCTOR</span><b>文</b></div><div class="translation-row"><select id="fromLang"><option value="es">Español</option><option value="en">Inglés</option><option value="fr">Francés</option></select><span>→</span><select id="toLang"><option value="en">Inglés</option><option value="es">Español</option><option value="fr">Francés</option></select></div><input class="translation-input" id="translationInput" placeholder="Escribe una frase..."/><button class="outline-button" id="translateButton">TRADUCIR</button><div class="translation-result" id="translationResult">La traducción aparecerá aquí.</div></div>
+
+        <div class="widget connections"><div class="widget-head"><span>CONEXIONES</span><b>⌘</b></div><div class="connection-row"><span class="service-icon gmail">✉</span><div><strong>Gmail</strong><small>Sin conectar</small></div><button class="connect">CONECTAR</button></div><div class="connection-row"><span class="service-icon wa">◌</span><div><strong>WhatsApp</strong><small>Sin conectar</small></div><button class="connect">CONECTAR</button></div><div class="connection-row"><span class="service-icon insta">◎</span><div><strong>Instagram</strong><small>Cuenta profesional</small></div><button class="connect">CONECTAR</button></div></div>
+      </section>
+
+      <section class="chat-bar"><div class="chat-icon">✦</div><input id="chatInput" placeholder="Escribe un comando para Jarvis..." /><button id="micButton" title="Hablar">◉</button><button id="sendButton" class="send-button">ENVIAR</button></section>
+      <div class="command-response" id="response"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
